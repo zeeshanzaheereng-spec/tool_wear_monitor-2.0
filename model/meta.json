@@ -1,0 +1,13 @@
+{
+  "baselines": {
+    "sce_per_force": 0.8487603716554983,
+    "chatter": 0.34243227198251625,
+    "ae_kurt": 1.1868928722883907
+  },
+  "metrics": {
+    "level_accuracy_unseen_cases": 0.874,
+    "f1_macro": 0.844,
+    "within_one_level": 1.0,
+    "n_training_recordings": 352
+  }
+}
