@@ -34,7 +34,7 @@ streamlit run app.py
 ```
 
 **As a notebook:** open [`notebook/Tool_Wear_Monitoring_System.ipynb`](notebook/Tool_Wear_Monitoring_System.ipynb) in Google Colab — same system, menu-driven interface.
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/tool-wear-monitor/blob/main/notebook/Tool_Wear_Monitoring_System.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zeeshanzaheereng-spec/tool-wear-monitor/blob/main/notebook/Tool_Wear_Monitoring_System.ipynb)
 *(replace `YOUR_USERNAME` after uploading)*
 
 ## Three ways to give it sensor input
